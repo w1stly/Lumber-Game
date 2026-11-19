@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1349056627769482590
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3927745154326164555}
+  - component: {fileID: 4021048120236943039}
+  m_Layer: 0
+  m_Name: MazeGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3927745154326164555
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349056627769482590}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4021048120236943039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349056627769482590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d15082c2d51cfa49b1a5b7a4a251478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  width: 25
+  height: 25
+  cellSize: 2.8
+  wallHeight: 2
+  wallThickness: 0.4
+  floorThickness: 0.5
+  ceilingThickness: 0.5
+  generatePatrolPoints: 1
+  patrolPointPrefab: {fileID: 6757209953903488071, guid: 8fdb34fa12ba6c646bafa39bf24ddfad, type: 3}
+  patrolPointSpacing: 3
+  patrolPointYOffset: 0.1
+  roomAttempts: 30
+  roomSizeMin: {x: 2, y: 2}
+  roomSizeMax: {x: 5, y: 5}
+  doorCount: 10
+  doorPrefab: {fileID: 3430592624606539037, guid: 27349159403722d449847df3f6ddd273, type: 3}
+  doorYOffset: 1
+  keyPrefab: {fileID: -2169659085007393579, guid: e8f33772130b9e54ba150254b98f4534, type: 3}
+  keySpawnHeight: 1
+  useRandomSeed: 1
+  seed: 12345
+  currentSeed: 238440375
+  floorMaterial: {fileID: 2100000, guid: a45972e3701e342448d4b3b801314618, type: 2}
+  ceilingMaterial: {fileID: 2100000, guid: bb92c21933e60bf409ca4a243546ef60, type: 2}
+  wallMaterial: {fileID: 2100000, guid: a45972e3701e342448d4b3b801314618, type: 2}
+  markerMaterial: {fileID: 2100000, guid: c719e38f25a9480abd2480ab621a2949, type: 2}
+  combineWalls: 1
+  root: {fileID: 0}
